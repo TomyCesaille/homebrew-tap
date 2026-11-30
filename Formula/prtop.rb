@@ -8,9 +8,9 @@ class Prtop < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/TomyCesaille/homebrew-tap/releases/download/prtop-0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "56b6a3664e3a3c995404e0d78e8d9f529f2a3fce94d5ffe6fe963417d54b7dc9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "10e233ac5d5ced347c659129be465d7a0a8996b37eb9ed45c7d0141f3530f40a"
+    root_url "https://github.com/TomyCesaille/homebrew-tap/releases/download/prtop-0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "82b2a904478d6914aa4f056718f58831d884c5b55750ccf07ba1725965dfb8fe"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "ae6a6d8aa40bccb045e16bb56dc0217a1c982078606838a65e0419e3e0b8728e"
   end
 
   depends_on "gh"
