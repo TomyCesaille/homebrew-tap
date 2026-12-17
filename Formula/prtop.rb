@@ -3,8 +3,8 @@ class Prtop < Formula
 
   desc "Live terminal table of your merge and pull requests, from review to production"
   homepage "https://github.com/TomyCesaille/prtop"
-  url "https://github.com/TomyCesaille/prtop/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "5a0bb95a50bfa8837324706643c461a14e97720373176c55371b24daa6a615fd"
+  url "https://github.com/TomyCesaille/prtop/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "1644c16f054a1c6e40be684eb6965a3a1daa5eb6e92438e4e46ffecd28f2dd4e"
   license "MIT"
 
   bottle do
