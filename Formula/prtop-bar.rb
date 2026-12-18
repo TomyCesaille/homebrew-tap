@@ -1,9 +1,8 @@
 class PrtopBar < Formula
   desc "Menu bar view of your merge and pull requests, from review to production"
   homepage "https://github.com/TomyCesaille/prtop-bar"
-  url "https://github.com/TomyCesaille/prtop-bar/archive/90388cc3053e2ba0493346da1492ceea77b290cf.tar.gz"
-  version "0.1.0"
-  sha256 "02d9c38cffd307fcf5ed1855e7fd401d662142fb03b8e75e3021fbfe384f7121"
+  url "https://github.com/TomyCesaille/prtop-bar/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "e5596f847d0c7eed73b9f85a7f530879435cc0c6c2e6f43bc56d8cf84b98e531"
   license "MIT"
 
   depends_on macos: :sonoma
