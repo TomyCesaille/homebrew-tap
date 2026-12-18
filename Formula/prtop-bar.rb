@@ -5,6 +5,11 @@ class PrtopBar < Formula
   sha256 "e5596f847d0c7eed73b9f85a7f530879435cc0c6c2e6f43bc56d8cf84b98e531"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/TomyCesaille/homebrew-tap/releases/download/prtop-bar-0.1.0"
+    sha256 arm64_tahoe: "c563ce8a43abcdedbfdef3e29725b3b087ea01cac526f63b49f74ecb2b8dd9b1"
+  end
+
   depends_on macos: :sonoma
   depends_on "tomycesaille/tap/prtop"
 
