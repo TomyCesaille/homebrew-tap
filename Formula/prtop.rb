@@ -3,14 +3,14 @@ class Prtop < Formula
 
   desc "Live terminal table of your merge and pull requests, from review to production"
   homepage "https://github.com/TomyCesaille/prtop"
-  url "https://github.com/TomyCesaille/prtop/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "1644c16f054a1c6e40be684eb6965a3a1daa5eb6e92438e4e46ffecd28f2dd4e"
+  url "https://github.com/TomyCesaille/prtop/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "c7a0af58fa334a9cfbff6ec6729c938e293a18c78584fe633ce8935609d68182"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/TomyCesaille/homebrew-tap/releases/download/prtop-0.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "dffcd89aa9e7a9b5558cfa54964e0019af625eb5faae1a9a71f0ec079dd3c225"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "f69f6b606167b33cabf2de7a8128156d268d8c6b651d517029ffc66ec7dbb6a9"
+    root_url "https://github.com/TomyCesaille/homebrew-tap/releases/download/prtop-0.5.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6e641bbe1dc683cf3b92cbed371ee5e0e0a445cb8ce5c04e53a97dab611d77e3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "a6a9e4354e592dbd1eead2403fb120a450d6d1786563e6e3a5c13f77c752097d"
   end
 
   depends_on "gh"
